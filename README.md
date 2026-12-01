@@ -20,7 +20,7 @@
 ## 👨‍💻 Sobre mim
 
 - 🎓 Análise e Desenvolvimento de Sistemas (ADS)
-- 🛠️ Cerca de 2 anos de experiência em TI (suporte/helpdesk e operações, com acompanhamento de deploys e participação em incidentes)
+- 🛠️ Cerca de 2 anos de experiência em TI (suporte/helpdesk e operações)
 - 🎯 Foco atual: **DevOps** (Linux, Python, pipelines)
 - 🌱 Estudando agora: SQL, modelagem de dados e boas práticas com Git
 - 📍 Brasília, DF
