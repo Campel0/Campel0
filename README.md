@@ -55,19 +55,6 @@
 
 ---
 
-## 🚀 Projetos em destaque
-
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| 📈 **Pipeline de cotações** | Coleta, tratamento e armazenamento de dados de bolsa e cripto, construído etapa por etapa | Python, SQL |
-| 📚 **FixGo** | Organizador de estudos em sistema web | React, JavaScript |
-| 🖥️ **Monitoramento de infraestrutura** | CPU, memória, disco, disponibilidade e alertas | Python |
-
-<!-- AJUSTE: coloque links para cada repositório, ex.: [Pipeline de cotações](https://github.com/Campel0/NOME-DO-REPO) -->
-<!-- AJUSTE: mantenha só os projetos que já estão no seu GitHub -->
-
----
-
 ## 📊 Estatísticas
 
 <p align="center">
@@ -80,6 +67,6 @@
 ## 📫 Vamos conversar?
 
 Estou aberto a oportunidades e trocas de conhecimento em dados e desenvolvimento.
-Me chame no [LinkedIn](https://www.linkedin.com/in/wellington-campelo-1948a4203/).
+Me chame no [LinkedIn]([https://www.linkedin.com/in/wellington-campelo-1948a4203/](https://www.linkedin.com/in/wellingtoncampelo/)).
 
 
