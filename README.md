@@ -58,8 +58,8 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Campel0&show_icons=true&theme=radical"/>
-  <img height="170" alt="Top langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Campel0&layout=compact&theme=radical"/>
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Campel0&show_icons=true&theme=radical"/>
+  <img height="170" alt="Top langs" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Campel0&layout=compact&theme=radical"/>
 </p>
 
 ---
